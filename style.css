@@ -1,0 +1,18 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  text-align:center;
+  background-color:#000000;
+}
+html{
+  
+  overflow:hidden;
+}
+canvas {
+  display: block;
+  margin: auto;
+  transform-origin:top left;
+  position:absolute;
+  top:0px;
+  left:0px;
+}
